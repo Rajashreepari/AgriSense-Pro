@@ -1,0 +1,32 @@
+{
+  "Linear Regression": {
+    "R2": 0.9903,
+    "RMSE": 1420.86,
+    "MAE": 955.8
+  },
+  "Ridge Regression": {
+    "R2": 0.9899,
+    "RMSE": 1443.67,
+    "MAE": 940.16
+  },
+  "Random Forest": {
+    "R2": 0.9665,
+    "RMSE": 2635.11,
+    "MAE": 803.2
+  },
+  "Gradient Boosting": {
+    "R2": 0.9983,
+    "RMSE": 600.14,
+    "MAE": 133.95
+  },
+  "XGBoost": {
+    "R2": 0.971,
+    "RMSE": 2451.66,
+    "MAE": 583.56
+  },
+  "ANN (Deep Learning)": {
+    "R2": 0.9791,
+    "RMSE": 2081.56,
+    "MAE": 1200.89
+  }
+}
