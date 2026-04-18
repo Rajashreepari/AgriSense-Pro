@@ -1,0 +1,8 @@
+TO SETUP ENVIRONMENT:
+1) python -m venv .venv
+2) ls .venv\Scripts
+3) .venv\Scripts\Activate.ps1
+
+python crop_yield_project.py
+python flask_api.py
+streamlit run streamlit_app.py
